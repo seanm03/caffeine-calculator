@@ -45,8 +45,10 @@
     "vitest-axe": "^0.1.0"
   },
   "overrides": {
+    "cross-spawn": "^7.1.0",
     "js-yaml": "^4.3.2",
     "minimatch": "^11.0.7",
+    "ws": "^8.23.0",
     "zod": "^4.6.6"
   }
 }
