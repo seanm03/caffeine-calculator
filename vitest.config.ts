@@ -7,7 +7,7 @@ export default defineConfig({
   resolve: { alias: { '@': path.resolve(import.meta.dirname, './src') } },
   test: {
     globals: true,
-    // jsdom ^26.1.0 — DOM environment for component/integration tests
+    // jsdom ^31.3.0 — DOM environment for component/integration tests
     environment: 'jsdom',
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
     setupFiles: ['./src/test/setup.ts'],
