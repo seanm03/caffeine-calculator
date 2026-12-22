@@ -1,4 +1,5 @@
 /* eslint-disable import/order -- vi.hoisted must precede imports to intercept env resolution */
+/* @vitest-environment-options { "url": "https://example.com/test-page" } */
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 
 vi.hoisted(() => {
@@ -32,10 +33,6 @@ beforeEach(() => {
   });
 
   vi.stubGlobal('fetch', mockFetch);
-
-  vi.stubGlobal('window', {
-    location: { href: 'https://example.com/test-page' },
-  });
 
   mockSendBeacon.mockReturnValue(true);
   mockFetch.mockResolvedValue({ ok: true });

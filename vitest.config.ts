@@ -9,6 +9,8 @@ export default defineConfig({
     globals: true,
     // jsdom ^31.3.0 — DOM environment for component/integration tests
     environment: 'jsdom',
+    // Reuse the jsdom environment per worker while keeping per-file isolation
+    pool: 'vmThreads',
     include: ['src/**/*.{test,spec}.{ts,tsx}'],
     setupFiles: ['./src/test/setup.ts'],
     // Skip CSS processing — Tailwind CSS is built at build time, not needed in unit tests
